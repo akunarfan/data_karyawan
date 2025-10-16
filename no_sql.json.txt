@@ -1,0 +1,22 @@
+[
+  {
+    "id_karyawan": "KRY001",
+    "nama_karyawan": "pa luthfi",
+    "departemen": "rendal",
+    "bagian": "tkno",
+    "lokasi_makan": "koperasi",
+    "date_created": "2025-10-16",
+    "date_modified": "2025-10-16",
+    "pic": "arpan"
+  },
+  {
+    "id_karyawan": "KRY002",
+    "nama_karyawan": "pa dwi",
+    "departemen": "har mekanik",
+    "bagian": "non teknis",
+    "lokasi_makan": "Kantin",
+    "date_created": "2025-10-15",
+    "date_modified": "2025-10-16",
+    "pic": "azka"
+  }
+]
